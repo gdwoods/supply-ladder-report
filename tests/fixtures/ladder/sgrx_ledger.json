@@ -1,0 +1,152 @@
+{
+ "ticker": "SGRX",
+ "name": "Sangrix",
+ "as_of": "2026-11-03",
+ "exchange": "nasdaq",
+ "shares": {
+  "os": {
+   "value": 3545018,
+   "accession": "ref: forensic report 2026-11-03 \u00a71",
+   "fi": "fact"
+  },
+  "float_hi": {
+   "value": 3545018,
+   "accession": "ref: forensic report 2026-11-03 \u00a71",
+   "fi": "fact"
+  },
+  "non_affiliate": {
+   "value": 3545018,
+   "accession": "ref: forensic report 2026-11-03 \u00a73.1",
+   "fi": "fact"
+  }
+ },
+ "cash": {
+  "lo": 0,
+  "hi": 900000.0
+ },
+ "burn_qtr": 730000.0,
+ "strip_notes": [
+  "F-3 shelf lapses 11/29; equity line unarmed (no resale registration)",
+  "FD 10.31M = 2.9x float"
+ ],
+ "splits": [
+  {
+   "ratio": "1:5",
+   "date": "2026-08-21",
+   "status": "effected"
+  },
+  {
+   "ratio": "1:8",
+   "date": "2026-11-13",
+   "status": "approved",
+   "note": "effective 11/13"
+  }
+ ],
+ "compliance": [
+  {
+   "rule": "bid_price",
+   "status": "active",
+   "lane": "no-cure (to 11/13/27)",
+   "desc": "30 closes below = no-cure delisting determination (to 11/13/27)",
+   "source": "6"
+  }
+ ],
+ "lots": [
+  {
+   "id": "sep_oct_conv",
+   "kind": "conversion",
+   "price": 1.63,
+   "shares": 2153257,
+   "sellable_now": true,
+   "label": "Note conversion price / warrant strike",
+   "desc": "ATW converts here; 5.18M note sh + 2.15M Sep-Oct conversion sh already sellable",
+   "short": "Sep-Oct conversions",
+   "source": "3.4/3.5"
+  },
+  {
+   "id": "aug_sep_conv",
+   "kind": "conversion",
+   "price": 2.55,
+   "shares": 1148638,
+   "sellable_now": true,
+   "label": "Aug-Sep conversion holders' avg cost",
+   "desc": "1.15M sh, sellable now; underwater below this",
+   "short": "Aug-Sep conversions",
+   "source": "3.5"
+  },
+  {
+   "id": "ptmms_pfw",
+   "kind": "prefunded_warrant",
+   "price": 7.74,
+   "shares": 1291573,
+   "sellable_now": false,
+   "label": "PTMMS pre-funded warrant basis",
+   "desc": "1,291,573 sh (36% of float), Rule 144 opens 12/29",
+   "source": "3.5/9",
+   "gate": {
+    "type": "rule144",
+    "until": "2026-12-29",
+    "condition": "Rule 144 clock; 4.99% blocker per exercise"
+   },
+   "in_table": true,
+   "table_name": "PFW (gated to 12/29)"
+  },
+  {
+   "id": "atw_alt",
+   "kind": "warrant",
+   "price": 0.0,
+   "shares": 86469,
+   "sellable_now": true,
+   "any_price": true,
+   "any_price_text": "ATW alt-cashless warrants: 86,469 sh at any price, exercisable now."
+  }
+ ],
+ "capacity": [
+  {
+   "name": "F-3 shelf headroom (I.B.5)",
+   "kind": "baby_shelf",
+   "live": true,
+   "expires": "2026-11-29",
+   "used_12m": 0,
+   "source": "3.1",
+   "any_price": true,
+   "any_price_text": "Issuer via F-3 baby shelf: registered primary, free-trading at close, any price until 11/29 (capped by dollars, see table)."
+  },
+  {
+   "name": "Note reset tranche (arms 12/8)",
+   "kind": "convert_reset",
+   "dollars": 8440000.0,
+   "live": false,
+   "valid_below": 1.63,
+   "source": "3.4",
+   "assumption": "assumes 12/8 reset price = price shown; no floor in 7(d)",
+   "check_prices": [
+    0.5,
+    1.0
+   ]
+  }
+ ],
+ "table_prices": [
+  "live",
+  0.5,
+  1.0
+ ],
+ "catalysts": [
+  {
+   "date": "2026-11-13",
+   "text": "1:8 split effective: prices x8; public Class A ~443K < 500K min"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "F-3 shelf lapses (last takedown ~11/27)"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "7(d) reset: $8.44M notes re-price to avg of 5 lowest VWAPs 11/16-12/7"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "PFW 1.29M sh + June-note shares: Rule 144 opens"
+  }
+ ]
+}

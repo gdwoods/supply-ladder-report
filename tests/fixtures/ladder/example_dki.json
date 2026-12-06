@@ -1,0 +1,144 @@
+{
+ "ticker": "DKI",
+ "name": "DarkIris",
+ "report_date": "2026-11-03",
+ "report_basis": "prev close $1.50 (Nov 3)",
+ "price_basis_note": "Prices on current basis (post 5/11/26 1:16 and 10/22/26 1:50; 800:1 cumulative). A second automatic 1:50 fires on the first close < $1.00: every price x50, share counts /50.",
+ "float_sh": 934625,
+ "float_lo": 903427,
+ "os_sh": 943223,
+ "adv20_report": 1298219,
+ "bid_line": 1.0,
+ "streak_target": 1,
+ "report_streak": "0 closes < $1.00 since 10/22; FIRST close below fires the second 1:50 (no cure period to 5/11/28)",
+ "strip_extra": [
+  "Cash est. $6.3-6.8M vs ~$0.30M/month burn (~21-23 months); mkt cap $1.41M ~0.2x cash",
+  "Public-float value $1.40M vs $1M Nasdaq line (= $1.07/sh)",
+  "Float 934.6K of 943.2K O/S; FD 1.17M = 1.25x float"
+ ],
+ "levels": [
+  {
+   "price": 1.0,
+   "type": "rule",
+   "style": "red_dashed",
+   "label": "Nasdaq $1.00 bid line / second 1:50 trigger",
+   "desc": "First close below fires the pre-authorized 1:50 (O/S to ~19-23K, under the 500K publicly-held minimum). No cure period to 5/11/28",
+   "source": "6/10",
+   "fi": "fact",
+   "sellable_now": false
+  },
+  {
+   "price": 1.07,
+   "type": "rule",
+   "style": "grey",
+   "label": "Public-float value = $1M line",
+   "desc": "5550(a)(5): 30 business days below starts a notice; $0.86 if the full ladder prints",
+   "source": "6",
+   "fi": "fact",
+   "sellable_now": false
+  },
+  {
+   "price": 5.31,
+   "type": "test",
+   "axis": "main",
+   "label": "October buyers' all-in break-even",
+   "desc": "$72.00 unit / 13.57 sh. First level where October paper is whole. Exercise shares cost them $0, so they sell below it too",
+   "source": "2.1/12.2",
+   "fi": "fact",
+   "sellable_now": false
+  },
+  {
+   "price": 14.0,
+   "type": "test",
+   "label": "ZEPO floor",
+   "desc": "Below $14.00 each common warrant delivers 12.57 sh for $0; above it, fewer shares",
+   "source": "3.3",
+   "fi": "fact",
+   "sellable_now": false
+  },
+  {
+   "price": 72.0,
+   "type": "seller_basis",
+   "label": "Oct 2026 unit price (L1, S.H.N., Orca)",
+   "desc": "17,979 sh + 65,354 pre-funded + 83,333 warrants, registered, sellable at exercise",
+   "shares": 83333,
+   "short": "Oct units",
+   "source": "3.5",
+   "fi": "fact",
+   "sellable_now": true
+  },
+  {
+   "price": 102.0,
+   "type": "test",
+   "label": "Common warrant cash strike",
+   "desc": "Not economic: ZEPO pays shares for $0 under $14.00. Expire 4/9/27",
+   "source": "3.3",
+   "fi": "fact",
+   "sellable_now": false
+  },
+  {
+   "price": 280.0,
+   "type": "gated_basis",
+   "label": "April PIPE basis (CEO Class B + Schedule II)",
+   "desc": "8,598 CEO Class B + <=31,198 pre-offering holders (list unfiled, some earlier basis); lock-up to 4/7/27",
+   "shares": 39796,
+   "source": "2.1/9",
+   "fi": "fact",
+   "sellable_now": false
+  }
+ ],
+ "any_price": [
+  "Warrant balance <=229,682 sh (L1, S.H.N., Orca): exercise for $0 under the $14.00 ZEPO floor and sell, 9.99% blocker each, registered, now.",
+  "883,292 shares already issued 10/9-10/19 at $0 marginal basis; >=603K had left the three investors by the 10/19 count."
+ ],
+ "frozen": [
+  "Any new issuance: Prime Number consent required until 1/7/27 (EX-1.1 7.G); no shelf, ATM or equity line on file. Prime ROFR to 4/9/27."
+ ],
+ "live_summary": "Warrant-balance sellers have a $0 marginal basis, so they are in profit at any price. No priced basis is in profit; October unit buyers (all-in $5.31) are underwater.",
+ "live_note": "PRE-MARKET 11/4: bid/ask $2.20/$2.21 (+47%) after 11/3 after-hours prints to $2.40, no filing. Line shows the 11/3 regular-session close.",
+ "curves": [],
+ "fixed_supply": [
+  {
+   "name": "warrant balance (live, sells at exercise)",
+   "shares": 229682,
+   "note": "0.24x O/S, 0.18x ADV20, 5% of the 10/29 session; max count"
+  },
+  {
+   "name": "CEO Class B + Schedule II (gated)",
+   "shares": 39796,
+   "note": "8,598 + <=31,198; lock-up ends 4/7/27 (0.04x float)"
+  }
+ ],
+ "table_prices": [
+  "live"
+ ],
+ "dates": [
+  {
+   "date": null,
+   "when": "Now-10/6/27",
+   "sort_date": "2026-11-04",
+   "text": "Second 1:50 window: first close < $1.00 fires it (last time, split effective 14 days after trigger)"
+  },
+  {
+   "date": "2027-01-07",
+   "text": "Standstill lapses: issuer may sell or file without Prime Number consent (watch F-1/F-3, DRS, PIPE 6-K)"
+  },
+  {
+   "date": "2027-01-31",
+   "text": "FY2026 20-F due: cover count vs 1,172,905 ladder max; cash, going concern, round-lot holders"
+  },
+  {
+   "date": "2027-04-07",
+   "text": "Lock-up ends: CEO Class B 8,598 + Schedule II <=31,198"
+  },
+  {
+   "date": "2027-04-09",
+   "text": "Common warrants expire; Prime Number ROFR ends"
+  },
+  {
+   "date": null,
+   "when": "Undated",
+   "text": "Commission decision on the stayed $5M MVLS rule: DKI's $1.41M would fail from the first counted day"
+  }
+ ]
+}

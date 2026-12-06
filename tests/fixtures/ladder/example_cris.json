@@ -1,0 +1,187 @@
+{
+  "ticker": "CRIS",
+  "name": "Curis",
+  "report_date": "2026-11-03",
+  "report_basis": "prev close $0.66 (Nov 2)",
+  "price_basis_note": "Prices on current basis (post 7/2/26 1:20). 11/18 vote seeks a 1:5-1:12 reverse split: every price level x5 to x12 if effected; dollar-capped layers unchanged.",
+  "float_sh": 4085598,
+  "float_lo": 2405044,
+  "os_sh": 6679229,
+  "adv20_report": 657805,
+  "bid_line": 1.0,
+  "report_streak": "29 of 30 sub-$1 closes at prev close; 30th lands 11/3 if it closes < $1; no compliance period (Panel Monitor to 7/24/27)",
+  "strip_extra": [
+    "Cash est. $4.5-6.7M vs ~$9.3M/qtr burn = 1.4-2.2 months; implied raise deadline Dec 2026-Jan 2027",
+    "Reverse split vote 11/18 (1:5-1:12); Q3 10-Q due by 11/16 (equity vs $2.5M)",
+    "Free float 2.41-4.09M of 6.68M O/S"
+  ],
+  "levels": [
+    {
+      "price": 0.51,
+      "type": "gated_basis",
+      "label": "Oct 2026 PIPE buyers' cost",
+      "desc": "16.67M sh/PFWs, unregistered: sellable only from resale S-1 EFFECT or Rule 144 on 4/19/27",
+      "shares": 16666680,
+      "short": "Oct PIPE",
+      "source": "3.5/2.1",
+      "fi": "fact",
+      "sellable_now": false
+    },
+    {
+      "price": 0.6,
+      "type": "seller_basis",
+      "label": "$0.60 warrant strike (registered)",
+      "desc": "4.86M registered warrants exercisable now; 16.67M more arm 4/19/27 (gated)",
+      "shares": 4860010,
+      "short": "$0.60 warrants",
+      "source": "3.3",
+      "fi": "fact",
+      "sellable_now": true
+    },
+    {
+      "price": 1.0,
+      "type": "rule",
+      "style": "red_dashed",
+      "label": "Nasdaq $1.00 bid line",
+      "desc": "30th sub-$1 close lands 11/3: Delist Determination, no compliance period (Panel Monitor to 7/24/27)",
+      "source": "6",
+      "fi": "fact",
+      "sellable_now": false
+    },
+    {
+      "price": 1.35,
+      "type": "test",
+      "axis": "main",
+      "label": "60-day-high close (shelf/ATM cap reference)",
+      "desc": "Sets the I.B.6 cap: any close above it enlarges the shelf/ATM that reopens at EFFECT+30. Rolls off after 11/3 (next $1.27)",
+      "source": "3.1",
+      "fi": "fact",
+      "sellable_now": false
+    },
+    {
+      "price": 1.5,
+      "type": "seller_basis",
+      "label": "Aug 2026 buyers' cost (public S-1)",
+      "desc": "3.73M sh-equivalent incl. anchor fund's 1.80M registered PFWs, sellable now; underwater below this",
+      "shares": 3733334,
+      "short": "Aug 2026 S-1",
+      "source": "3.5",
+      "fi": "fact",
+      "sellable_now": true
+    },
+    {
+      "price": 11.26,
+      "type": "test",
+      "label": "Price to exceed baby shelf (I.B.6)",
+      "desc": "$75M / 6.66M non-affiliate sh: 17x prev close",
+      "source": "3.1",
+      "fi": "fact",
+      "sellable_now": false
+    },
+    {
+      "price": 15.0,
+      "type": "seller_basis",
+      "label": "Jan 2026 PIPE basis / A-C warrant strike",
+      "desc": "1.35M sh sellable; 1.57M unamended A/C warrants at $15.00",
+      "shares": 1346346,
+      "short": "Jan PIPE",
+      "source": "3.3/3.5",
+      "fi": "fact",
+      "sellable_now": true
+    }
+  ],
+  "any_price": [
+    "Registered PFWs ($0.01 strike), >=1.87M sh: exercise and sell at ANY price, now. Anchor fund holds 1.80M of them at its 9.99% blocker."
+  ],
+  "frozen": [
+    "Shelf, ATM, PIPE and any new registration: frozen until 30 days after the resale S-1 is EFFECTIVE (SPA 4.11). Capacity returns on a filing the company controls, not on price."
+  ],
+  "live_note": "Plus >=1.87M registered $0.01 PFWs that sell at any price.",
+  "curves": [
+    {
+      "name": "Shelf/ATM cap (I.B.6)",
+      "dollars": 3000000,
+      "live": false,
+      "source": "3.1",
+      "dollars_schedule": [
+        [
+          "2026-11-04",
+          2820000
+        ],
+        [
+          "2026-11-10",
+          2510000
+        ],
+        [
+          "2026-11-23",
+          1950000
+        ],
+        [
+          "2026-12-01",
+          1780000
+        ]
+      ],
+      "assumption": "arms EFFECT+30; cap decays as the 60-day high rolls off unless a higher close prints",
+      "report_checks": [
+        [
+          0.66,
+          4540360
+        ]
+      ]
+    }
+  ],
+  "fixed_supply": [
+    {
+      "name": "Registered $0.60 warrants (live)",
+      "shares": 4860010,
+      "note": "exercise-and-sell above $0.60; $2.92M cash if fully exercised"
+    },
+    {
+      "name": "Oct PIPE sh/PFWs (gated)",
+      "shares": 16666680,
+      "note": "resale S-1 EFFECT (due 11/18; EFFECT by 1/17/27, 2/16/27 if reviewed) or Rule 144 4/19/27"
+    },
+    {
+      "name": "Oct $0.60 warrants (gated)",
+      "shares": 16666680,
+      "note": "exercisable from 4/19/27"
+    }
+  ],
+  "table_prices": [
+    "live",
+    0.51,
+    1.35
+  ],
+  "dates": [
+    {
+      "date": "2026-11-03",
+      "text": "30th sub-$1 close if today closes < $1: Delist Determination + Item 3.01 8-K within 4 business days"
+    },
+    {
+      "date": "2026-11-16",
+      "text": "Q3 10-Q: 9/30 equity vs $2.5M (shortfall = second Delist Determination)"
+    },
+    {
+      "date": "2026-11-18",
+      "text": "Special meeting: reverse split 1:5-1:12 + resale S-1 filing deadline"
+    },
+    {
+      "date": null,
+      "when": "Dec 2026",
+      "text": "CLL readout (5-10 pts); October money runs out about here",
+      "sort_date": "2026-12-15"
+    },
+    {
+      "date": "2027-01-17",
+      "text": "Resale S-1 EFFECT deadline (2/16/27 if reviewed); EFFECT frees PIPE block, +30d reopens shelf/ATM"
+    },
+    {
+      "date": "2027-04-12",
+      "text": "S-3 333-276950 expires (new S-3 needed for any shelf/ATM)"
+    },
+    {
+      "date": "2027-04-19",
+      "text": "Oct warrants exercisable (16.67M @ $0.60) + Rule 144 on PIPE paper"
+    }
+  ]
+}

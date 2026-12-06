@@ -1,0 +1,154 @@
+{
+  "ticker": "SGRX",
+  "name": "Sangrix",
+  "report_date": "2026-11-03",
+  "report_basis": "prev close $0.738 (Nov 2)",
+  "price_basis_note": "Prices on current basis (post 8/21/26 1:5). 1:8 split effective 11/13: every price level x8; dollar-capped layers unchanged.",
+  "float_sh": 3545018,
+  "os_sh": 3545018,
+  "adv20_report": 13160000,
+  "bid_line": 1.0,
+  "report_streak": "20 of 30 sub-$1 closes at prev close; 30th = 11/16 if run continues",
+  "strip_extra": [
+    "Cash est. ~$0-0.9M vs $0.73M/qtr burn",
+    "F-3 shelf lapses 11/29; equity line unarmed (no resale registration)",
+    "Float 3.55M; FD 10.31M = 2.9x float"
+  ],
+  "levels": [
+    {
+      "price": 1.0,
+      "type": "rule",
+      "style": "red_dashed",
+      "label": "Nasdaq $1.00 bid line",
+      "desc": "30 closes below = no-cure delisting determination (to 11/13/27)",
+      "source": "6",
+      "fi": "fact",
+      "sellable_now": false
+    },
+    {
+      "price": 1.63,
+      "type": "seller_basis",
+      "label": "Note conversion price / warrant strike",
+      "desc": "ATW converts here; 5.18M note sh + 2.15M Sep-Oct conversion sh already sellable",
+      "shares": 2153257,
+      "source": "3.4/3.5",
+      "fi": "fact",
+      "sellable_now": true,
+      "short": "Sep-Oct conversions"
+    },
+    {
+      "price": 2.55,
+      "type": "seller_basis",
+      "label": "Aug-Sep conversion holders' avg cost",
+      "desc": "1.15M sh, sellable now; underwater below this",
+      "shares": 1148638,
+      "source": "3.5",
+      "fi": "fact",
+      "sellable_now": true,
+      "short": "Aug-Sep conversions"
+    },
+    {
+      "price": 2.1,
+      "type": "test",
+      "label": "Shelf-cap reference (60-day-high close)",
+      "desc": "Rolls to $1.79 on 11/4; sets F-3 headroom (1/3 of float value)",
+      "source": "3.1",
+      "fi": "fact",
+      "sellable_now": false
+    },
+    {
+      "price": 7.74,
+      "type": "gated_basis",
+      "label": "PTMMS pre-funded warrant basis",
+      "desc": "1,291,573 sh (36% of float), Rule 144 opens 12/29",
+      "shares": 1291573,
+      "source": "3.5/9",
+      "fi": "fact",
+      "sellable_now": false
+    }
+  ],
+  "any_price": [
+    "Issuer via F-3 baby shelf: registered primary, free-trading at close, any price until 11/29 (capped by dollars, see table).",
+    "ATW alt-cashless warrants: 86,469 sh at any price, exercisable now."
+  ],
+  "curves": [
+    {
+      "name": "F-3 shelf headroom (I.B.5)",
+      "dollars": 2480000,
+      "live": true,
+      "source": "3.1",
+      "dollars_schedule": [
+        [
+          "2026-11-04",
+          2120000
+        ],
+        [
+          "2026-11-30",
+          0
+        ]
+      ],
+      "report_checks": [
+        [
+          0.738,
+          3360000
+        ]
+      ]
+    },
+    {
+      "name": "Note reset tranche (arms 12/8)",
+      "dollars": 8440000,
+      "live": false,
+      "valid_below": 1.63,
+      "source": "3.4",
+      "assumption": "assumes 12/8 reset price = price shown; no floor in 7(d)",
+      "report_checks": [
+        [
+          0.738,
+          11434290
+        ],
+        [
+          0.5,
+          16880000
+        ],
+        [
+          1.0,
+          8440000
+        ]
+      ]
+    }
+  ],
+  "fixed_supply": [
+    {
+      "name": "PFW (gated to 12/29)",
+      "shares": 1291573,
+      "note": "Rule 144 clock; 4.99% blocker per exercise"
+    }
+  ],
+  "table_prices": [
+    "live",
+    0.5,
+    1.0
+  ],
+  "dates": [
+    {
+      "date": "2026-11-13",
+      "text": "1:8 split effective: prices x8; public Class A ~443K < 500K min"
+    },
+    {
+      "date": "2026-11-16",
+      "text": "30th sub-$1 close if every session stays < $1 (no-cure)"
+    },
+    {
+      "date": "2026-11-29",
+      "text": "F-3 shelf lapses (last takedown ~11/27)"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "7(d) reset: $8.44M notes re-price to avg of 5 lowest VWAPs 11/16-12/7"
+    },
+    {
+      "date": "2026-12-29",
+      "text": "PFW 1.29M sh + June-note shares: Rule 144 opens"
+    }
+  ]
+}

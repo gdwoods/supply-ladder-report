@@ -1,0 +1,137 @@
+{
+  "ticker": "CHSN",
+  "name": "Chanson International",
+  "report_date": "2026-11-03",
+  "report_basis": "prev close $0.991 (Nov 2)",
+  "price_basis_note": "Prices on current basis (post 5/7/26 split). Pending 1:100 consolidation: every price level x100, ATM dollars unchanged.",
+  "float_sh": 7040064,
+  "os_sh": 7415402,
+  "adv20_report": 3880000,
+  "bid_line": 1.0,
+  "report_streak": "1 of 30 sub-$1 closes at prev close; no-cure lane to 5/7/27",
+  "strip_extra": [
+    "Cash ~$22M est. vs ~$1.6M/qtr burn (but raises leave as PRC counterparty loans)",
+    "Bank debt $1.75M due 3/23/27",
+    "Float 7.04M of 7.42M O/S"
+  ],
+  "levels": [
+    {
+      "price": 0.674,
+      "type": "rule",
+      "style": "grey",
+      "label": "$5M market-cap rule line",
+      "desc": "On hold at the SEC (stayed), not active",
+      "source": "6",
+      "fi": "fact",
+      "sellable_now": false
+    },
+    {
+      "price": 0.8,
+      "type": "seller_basis",
+      "label": "Aug 2026 Reg S buyers' cost",
+      "desc": "5.0M sh, no lock-up, sellable now",
+      "shares": 5000000,
+      "source": "3.5",
+      "fi": "fact",
+      "sellable_now": true,
+      "short": "Aug 2026 Reg S"
+    },
+    {
+      "price": 1.0,
+      "type": "rule",
+      "style": "red_dashed",
+      "label": "Nasdaq $1.00 bid line",
+      "desc": "30 closes below = no-cure delisting determination (to 5/7/27)",
+      "source": "6",
+      "fi": "fact",
+      "sellable_now": false
+    },
+    {
+      "price": 6.91,
+      "type": "seller_basis",
+      "label": "Apr 2026 ATM buyers' avg cost",
+      "desc": "1.93M sh at ~$6.91 gross avg, sellable (underwater below this)",
+      "shares": 1932571,
+      "source": "3.2/3.5",
+      "fi": "fact",
+      "sellable_now": true,
+      "short": "Apr ATM"
+    },
+    {
+      "price": 10.65,
+      "type": "test",
+      "label": "Shelf retest threshold (4/30/27)",
+      "desc": "Needs 60-day-high close >= $10.65 or new takedowns capped at 1/3 of float value",
+      "source": "3.1",
+      "fi": "fact",
+      "sellable_now": false
+    },
+    {
+      "price": 80.0,
+      "type": "gated_basis",
+      "label": "Nov 2025 block cost",
+      "desc": "375K sh, locked to 11/18, free 11/19",
+      "shares": 375000,
+      "source": "2.1",
+      "fi": "fact",
+      "sellable_now": false
+    }
+  ],
+  "any_price": [
+    "Issuer via AC Sunshine ATM: $205.9M left, market sales at ANY price. No floor in the agreement (minimum is set per placement notice)."
+  ],
+  "curves": [
+    {
+      "name": "ATM (AC Sunshine)",
+      "dollars": 205900000,
+      "live": true,
+      "source": "3.2",
+      "report_checks": [
+        [
+          1.0,
+          206000000
+        ],
+        [
+          1.46,
+          141000000
+        ],
+        [
+          2.3,
+          90000000
+        ]
+      ]
+    }
+  ],
+  "fixed_supply": [
+    {
+      "name": "Aug 2026 Reg S block",
+      "shares": 5000000,
+      "note": "sellable, in profit above $0.80"
+    }
+  ],
+  "table_prices": [
+    "live",
+    1.0,
+    0.8
+  ],
+  "dates": [
+    {
+      "date": "2026-11-19",
+      "text": "Nov-2025 block unlocks: 375K sh (5.3% of float), $80 basis"
+    },
+    {
+      "date": null,
+      "when": "late Nov-Dec",
+      "text": "1:100 split: ~74K Class A, publicly held < 500K Nasdaq min (cure = issuance)",
+      "sort_date": "2026-11-30"
+    },
+    {
+      "date": "2027-04-30",
+      "text": "FY2026 20-F: shelf retest (needs >= $10.65 close)"
+    },
+    {
+      "date": "2027-05-07",
+      "text": "1-yr post-split lookback ends (unless 1:100 resets it)"
+    }
+  ]
+}
